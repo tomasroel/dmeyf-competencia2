@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# Corre wf-rare.ipynb una vez por primigenia (6, las mismas que BF_nuevo), en secuencia,
+# Corre wf-rare.ipynb una vez por primigenia (6), en secuencia,
 # y al final arma el ensamble de ensambles sobre 202106.
 #
 #   nohup bash correr_rare.sh > correr_rare.log 2>&1 &
@@ -13,7 +13,7 @@
 set -uo pipefail
 cd "$(dirname "$0")"
 
-SEMILLAS=(911341 727777 773777 775777 777737 787777)
+SEMILLAS=(911341 474533 835927 140773 554293 727777)
 DATASETS=~/buckets/b1/datasets
 EXP=~/buckets/b1/exp/wf_rare_semillas
 URL="https://storage.googleapis.com/open-courses/dmeyf2026-9c6f/competencia_02_crudo.csv.gz"

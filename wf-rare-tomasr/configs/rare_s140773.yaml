@@ -1,4 +1,4 @@
-# wf-rare con primigenia 777737. Copia de wf-rare/config-rare.yaml;
+# wf-rare con primigenia 140773. Copia de wf-rare/config-rare.yaml;
 # cambian solo directorios (VM), semilla_primigenia, exp_name y notify.
 
 directorios:  # Definidos relativos al root del repo -> al leerse en el script se pasan a absolutas para respetar los setwd()
@@ -7,7 +7,7 @@ directorios:  # Definidos relativos al root del repo -> al leerse en el script s
 
 
 training:  
-  semilla_primigenia: [777737]
+  semilla_primigenia: [140773]
   semillas: [230047, 230059, 230063, 230077, 230081, 137363,  284309,	417563,	638417,	873457]
   train: [201901,201902,201903,201904,201905,201906,201907,201908,201909,201910,201911,201912,202001,202002,202003,202004,202005,202006,202007,202008,202009,202010,202011,202012,202101,202102]
   validate: [202104]
@@ -22,7 +22,7 @@ training:
   campos_excluidos: ["numero_de_cliente", "foto_mes", "clase_ternaria"]       #BASELINE
 
 bayesian:
-  exp_name: "wf_rare_s777737"
+  exp_name: "wf_rare_s140773"
   kmaldicion: 3                                            #BASELINE
   ksemillerio: 32                                           #BASELINE
   repe: 1                                                  #BASELINE
