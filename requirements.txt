@@ -1,0 +1,10 @@
+# Entorno de analisis de corridas (competencia 2).
+# Crear:   uv venv --python 3.14 .venv && uv pip install --python .venv -r requirements.txt
+numpy
+pandas
+pyarrow
+matplotlib
+seaborn
+scipy
+ipykernel
+jupyterlab

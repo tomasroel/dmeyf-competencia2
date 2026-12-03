@@ -1,0 +1,152 @@
+[NbConvertApp] Converting notebook BF_nuevo.ipynb to notebook
+Traceback (most recent call last):
+  File "/home/ds/.venv/bin/jupyter-nbconvert", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/ds/.venv/lib/python3.14/site-packages/jupyter_core/application.py", line 284, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/.venv/lib/python3.14/site-packages/traitlets/config/application.py", line 1080, in launch_instance
+    app.start()
+    ~~~~~~~~~^^
+  File "/home/ds/.venv/lib/python3.14/site-packages/nbconvert/nbconvertapp.py", line 420, in start
+    self.convert_notebooks()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ds/.venv/lib/python3.14/site-packages/nbconvert/nbconvertapp.py", line 597, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/.venv/lib/python3.14/site-packages/nbconvert/nbconvertapp.py", line 563, in convert_single_notebook
+    output, resources = self.export_single_notebook(
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        notebook_filename, resources, input_buffer=input_buffer
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ds/.venv/lib/python3.14/site-packages/nbconvert/nbconvertapp.py", line 487, in export_single_notebook
+    output, resources = self.exporter.from_filename(
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        notebook_filename, resources=resources
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ds/.venv/lib/python3.14/site-packages/nbconvert/exporters/exporter.py", line 201, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/.venv/lib/python3.14/site-packages/nbconvert/exporters/exporter.py", line 220, in from_file
+    return self.from_notebook_node(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        nbformat.read(file_stream, as_version=4), resources=resources, **kw
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ds/.venv/lib/python3.14/site-packages/nbconvert/exporters/notebook.py", line 36, in from_notebook_node
+    nb_copy, resources = super().from_notebook_node(nb, resources, **kw)
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/.venv/lib/python3.14/site-packages/nbconvert/exporters/exporter.py", line 154, in from_notebook_node
+    nb_copy, resources = self._preprocess(nb_copy, resources)
+                         ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/.venv/lib/python3.14/site-packages/nbconvert/exporters/exporter.py", line 353, in _preprocess
+    nbc, resc = preprocessor(nbc, resc)
+                ~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/ds/.venv/lib/python3.14/site-packages/nbconvert/preprocessors/base.py", line 48, in __call__
+    return self.preprocess(nb, resources)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/ds/.venv/lib/python3.14/site-packages/nbconvert/preprocessors/execute.py", line 103, in preprocess
+    self.preprocess_cell(cell, resources, index)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/.venv/lib/python3.14/site-packages/nbconvert/preprocessors/execute.py", line 124, in preprocess_cell
+    cell = self.execute_cell(cell, index, store_history=True)
+  File "/home/ds/.venv/lib/python3.14/site-packages/jupyter_core/utils/__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/ds/.venv/lib/python3.14/site-packages/nbclient/client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "/home/ds/.venv/lib/python3.14/site-packages/nbclient/client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+bitacora("Final Training START")
+X_future <- data.matrix(dfuture[, campos_buenos, with = FALSE])
+prob_semillas <- matrix(NA_real_, nrow = nrow(X_future), ncol = length(PARAM$semillas_final))
+
+t0_prod <- Sys.time()
+lista_importancia <- list()
+tiempos_semillas <- list()
+
+set.seed(PARAM$semilla_primigenia, kind= "L'Ecuyer-CMRG")  # inicializo con mi primer semilla
+dataset_train[, azar := runif(.N)]
+dataset_train_sample <- dataset_train[
+  azar <= PARAM$trainingstrategy$undersampling | clase_ternaria %in% c("BAJA+1", "BAJA+2")
+]
+
+dtrain_final <- lgb.Dataset(
+  data= data.matrix(dataset_train_sample[, campos_buenos, with = FALSE]),
+  label= dataset_train_sample[, clase01]
+)
+
+
+for (j in seq_along(PARAM$semillas_final)) {
+  sem <- PARAM$semillas_final[j]
+  t1 <- Sys.time()
+
+  param_semilla <- param_final
+  param_semilla$seed <- sem
+
+  modelo_final <- lgb.train(
+    data= dtrain_final,
+    param= param_semilla
+  )
+
+  imp <- lgb.importance(modelo_final)
+  imp[, semilla := sem]
+  lista_importancia[[j]] <- imp
+
+
+  # aplico el modelo a los datos del futuro
+  prob_semillas[, j] <- predict(modelo_final, X_future)
+  rm(modelo_final); gc(verbose = FALSE)
+  dt_semilla <- round(as.numeric(Sys.time() - t1, units = "mins"), 2)
+  tiempos_semillas[[j]] <- data.table(semilla = sem, minutos = dt_semilla)
+  cat("Semilla", sem, "lista en", dt_semilla, "min\n")
+  bitacora(paste0("Final Training  iter= ", j ) )
+}
+
+prob_final <- rowMeans(prob_semillas)
+saveRDS(prob_semillas, "prob_202106_por_semilla.rds")
+
+tb_importancia <- rbindlist(lista_importancia)
+tb_importancia_prom <- tb_importancia[, list(
+  Gain_prom = mean(Gain), Gain_sd = sd(Gain),
+  Cover_prom = mean(Cover), Frequency_prom = mean(Frequency)
+), by = Feature]
+
+setorder(tb_importancia_prom, -Gain_prom)
+fwrite(tb_importancia, "feature_importance_por_semilla.csv")
+fwrite(tb_importancia_prom, "feature_importance_promedio.csv")
+fwrite(rbindlist(tiempos_semillas), "tiempos_por_semilla.csv")
+marcar_tiempo("produccion_semillerio", t0_prod)
+bitacora("Final Training END")
+------------------
+
+----- stdout -----
+20261128.002318	45	Final Training START
+------------------
+
+Error: R character strings are limited to 2^31-1 bytes
+Traceback:
+
+1. lgb.model.dt.tree(model = model)   # at line 49 of file /tmp/RtmpNDGtcP/R.INSTALL16b777deeb843/lightgbm/R/lgb.importance.R
+2. lgb.dump(booster = model, num_iteration = num_iteration, start_iteration = start_iteration)   # at line 63-67 of file /tmp/RtmpNDGtcP/R.INSTALL16b777deeb843/lightgbm/R/lgb.model.dt.tree.R
+3. booster$dump_model(num_iteration = num_iteration, start_iteration = start_iteration)   # at line 1465-1469 of file /tmp/RtmpNDGtcP/R.INSTALL16b777deeb843/lightgbm/R/lgb.Booster.R
+4. .handleSimpleError(function (cnd) 
+ . {
+ .     watcher$capture_plot_and_output()
+ .     cnd <- sanitize_call(cnd)
+ .     watcher$push(cnd)
+ .     switch(on_error, continue = invokeRestart("eval_continue"), 
+ .         stop = invokeRestart("eval_stop"), error = NULL)
+ . }, "R character strings are limited to 2^31-1 bytes", base::quote(NULL))
+

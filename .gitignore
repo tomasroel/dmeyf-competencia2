@@ -1,0 +1,23 @@
+# entorno virtual de Python (se recrea con requirements.txt)
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (no subir)
+datasets/
+competencia_02*.csv
+*.csv.gz
+
+# Salidas pesadas (quedan solo en la compu)
+*.rds
+*.tar.gz
+*.zip
+modelito.txt
+curva_ganancia.csv
+prediccion_202106.csv
+
+# Secretos
+.env
+.Renviron
+kaggle.json
