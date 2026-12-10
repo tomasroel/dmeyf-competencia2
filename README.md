@@ -20,7 +20,6 @@ Cada carpeta tiene su README con cómo se corrió en la VM y qué salidas dejó.
 | [`2_0_wf-epic/`](2_0_wf-epic/) | wf-epic, con y sin promedio histórico, 6 primigenias | `wf-epic.ipynb` |
 | [`3_0_bf_histmean/`](3_0_bf_histmean/) | BF_nuevo + promedio histórico, 1 primigenia | `BF_histmean.ipynb` |
 | [`analisis/`](analisis/) | comparación de corridas, punto de corte y CSV de la entrega | `analisis_corridas.ipynb`, `entrega.ipynb` |
-| `contexto/` | material de la cátedra y resumen de la competencia 1 | |
 
 ## Resultados en 202106
 

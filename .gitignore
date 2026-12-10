@@ -33,3 +33,6 @@ feature_importance_por_semilla.csv
 # Notas de trabajo con Claude (no se comparten)
 CLAUDE.md
 .claude/
+
+# Material de la catedra (no se comparte)
+contexto/
