@@ -29,3 +29,7 @@ analisis/cache/
 # Importancia por semilla: unos 2 MB por corrida (80 MB en total). Queda la promedio.
 # (las de baseline/ ya estaban en el repo antes de esta regla)
 feature_importance_por_semilla.csv
+
+# Notas de trabajo con Claude (no se comparten)
+CLAUDE.md
+.claude/

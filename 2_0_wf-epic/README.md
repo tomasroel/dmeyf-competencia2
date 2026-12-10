@@ -21,7 +21,7 @@ Las 6 primigenias de wf-rare: 911341, 474533, 835927, 140773, 554293, 727777 (6 
 |---|---|---|---|---|
 | `e0_epic.yaml` | `2_0_epic` | `config-epic.yaml` con lags 1 y 2 (el 12 no funcionó) y sin `internet` | 757 | sí |
 | `e1_fe_historico.yaml` | `2_0_fe_historico` | e0 + `fe_historico` | 908 | sí |
-| `e2_fe_hist_intrames.yaml` | `2_0_fe_hist_intrames` | e0 + `fe_historico` + `fe_intrames` | 1376 | no |
+| `e2_fe_hist_intrames.yaml` | `2_0_fe_hist_intrames` | e0 + `fe_historico` + `fe_intrames` | 1376 | falló en la VM y no se reintentó por falta de tiempo; sin resultados |
 
 ## Cómo se corrió
 

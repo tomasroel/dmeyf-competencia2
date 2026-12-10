@@ -18,7 +18,7 @@ Un config por experimento, con las 10 primigenias en `training.primigenias`: 911
 | `c0_base.yaml` | ninguna (= wf-rare) | no: la referencia es wf-rare |
 | `c1_fe_historico.yaml` | `fe_historico` | sí → `1_0_fe_historico/` |
 | `c2_fe_intrames.yaml` | `fe_intrames` | sí → `1_0_fe_intrames/` |
-| `c3_meses_rotos.yaml` | `meses_rotos` | no |
+| `c3_meses_rotos.yaml` | `meses_rotos` | se cortó a mitad de corrida porque daba muy mal; sin resultados |
 | `c4_pesos_meses.yaml` | `pesos_meses` | sí → `1_0_pesos_meses/` |
 
 ## Cómo se corrió
@@ -57,4 +57,4 @@ No están en el repo: `prob_202106_por_semilla.rds`, `prob_202108_por_semilla.rd
 | `fe_intrames` | 493,3 M (desvío 2,7) | 494,8 M (11.671 envíos) |
 | `pesos_meses` | 475,1 M (desvío 2,1) | 477,1 M (11.314 envíos) |
 
-Solo `fe_historico` mejoró. Pasó a 2_0 y 3_0.
+Solo `fe_historico` mejoró, y es la mejora que pasó a 2_0 y 3_0. `meses_rotos` se cortó antes de terminar porque daba muy mal.
