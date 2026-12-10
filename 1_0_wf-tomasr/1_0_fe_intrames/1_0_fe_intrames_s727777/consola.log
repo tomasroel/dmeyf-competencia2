@@ -1,0 +1,4 @@
+[NbConvertApp] Converting notebook wf-tomasr.ipynb to notebook
+/home/ds/.venv/lib/python3.14/site-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+[NbConvertApp] Writing 278335 bytes to /home/ds/buckets/b1/exp/1_0_fe_intrames/1_0_fe_intrames_s727777/notebook_ejecutado.ipynb

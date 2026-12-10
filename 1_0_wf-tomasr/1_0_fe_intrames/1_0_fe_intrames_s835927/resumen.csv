@@ -1,0 +1,2 @@
+columnas,auc_validacion_BO,auc_202106,num_iterations,num_leaves,min_sum_hessian_in_leaf,ganancia_maxima,envios_en_el_maximo,config,semilla_primigenia,mejoras
+1152,550.878461538461,0.923906593481791,32,32,33.2341157017965,497300109.89011,11756,c2_fe_intrames,835927,fe_intrames

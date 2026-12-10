@@ -1,0 +1,109 @@
+fecha	memLibre	mensaje
+20261204.100936	72.6	Dataset lectura
+20261204.100950	72.4	Data Quality
+20261204.100950	72.4	Feature Engineering Historico START
+20261204.101113	61.1	Feature Engineering Historico END
+20261204.101113	61.1	FE historico promedio START
+20261204.101202	48.3	FE historico promedio END
+20261204.101219	34.1	Training meses
+20261204.101219	34.1	Bayesian Optimization semillas
+20261204.101222	32.2	dtrain creado
+20261204.101224	39.1	validate_matrix creada
+20261204.101224	39.1	Bayesian Optimization configured
+20261204.101224	39.1	Bayesian Optimization START
+20261204.102246	37.8	Bayesian Optimization  iter= 1
+20261204.103312	32.5	Bayesian Optimization  iter= 2
+20261204.103641	29	Bayesian Optimization  iter= 3
+20261204.104708	21.9	Bayesian Optimization  iter= 4
+20261204.105727	13.6	Bayesian Optimization  iter= 5
+20261204.110101	19.7	Bayesian Optimization  iter= 6
+20261204.110434	19.6	Bayesian Optimization  iter= 7
+20261204.110802	19.5	Bayesian Optimization  iter= 8
+20261204.111150	22.3	Bayesian Optimization  iter= 9
+20261204.111512	22.2	Bayesian Optimization  iter= 10
+20261204.112514	21.5	Bayesian Optimization  iter= 11
+20261204.113544	19.4	Bayesian Optimization  iter= 12
+20261204.113544	19.4	Bayesian Optimization END
+20261204.113546	23.5	Final Training housekeeping
+20261204.113546	23.5	Final Training semillas
+20261204.113546	23.5	Final Training START
+20261204.113621	25.6	Final Training  iter= 1
+20261204.113631	25.6	Final Training  iter= 2
+20261204.113640	25.6	Final Training  iter= 3
+20261204.113650	25.6	Final Training  iter= 4
+20261204.113700	25.6	Final Training  iter= 5
+20261204.113711	25.6	Final Training  iter= 6
+20261204.113721	25.6	Final Training  iter= 7
+20261204.113732	25.6	Final Training  iter= 8
+20261204.113742	25.6	Final Training  iter= 9
+20261204.113751	25.6	Final Training  iter= 10
+20261204.113802	25.6	Final Training  iter= 11
+20261204.113811	25.6	Final Training  iter= 12
+20261204.113821	25.6	Final Training  iter= 13
+20261204.113832	25.6	Final Training  iter= 14
+20261204.113842	25.6	Final Training  iter= 15
+20261204.113852	25.6	Final Training  iter= 16
+20261204.113903	25.6	Final Training  iter= 17
+20261204.113913	25.6	Final Training  iter= 18
+20261204.113923	25.6	Final Training  iter= 19
+20261204.113932	25.6	Final Training  iter= 20
+20261204.113942	25.6	Final Training  iter= 21
+20261204.113952	25.6	Final Training  iter= 22
+20261204.114003	25.6	Final Training  iter= 23
+20261204.114013	25.6	Final Training  iter= 24
+20261204.114022	25.6	Final Training  iter= 25
+20261204.114032	25.6	Final Training  iter= 26
+20261204.114041	25.6	Final Training  iter= 27
+20261204.114051	25.6	Final Training  iter= 28
+20261204.114100	25.6	Final Training  iter= 29
+20261204.114110	25.6	Final Training  iter= 30
+20261204.114119	25.6	Final Training  iter= 31
+20261204.114129	25.6	Final Training  iter= 32
+20261204.114138	25.6	Final Training  iter= 33
+20261204.114147	25.6	Final Training  iter= 34
+20261204.114158	25.6	Final Training  iter= 35
+20261204.114207	25.6	Final Training  iter= 36
+20261204.114216	25.6	Final Training  iter= 37
+20261204.114226	25.6	Final Training  iter= 38
+20261204.114235	25.6	Final Training  iter= 39
+20261204.114244	25.6	Final Training  iter= 40
+20261204.114253	25.6	Final Training  iter= 41
+20261204.114303	25.6	Final Training  iter= 42
+20261204.114312	25.6	Final Training  iter= 43
+20261204.114321	25.6	Final Training  iter= 44
+20261204.114331	25.6	Final Training  iter= 45
+20261204.114340	25.6	Final Training  iter= 46
+20261204.114349	25.6	Final Training  iter= 47
+20261204.114359	25.6	Final Training  iter= 48
+20261204.114408	25.6	Final Training  iter= 49
+20261204.114417	25.6	Final Training  iter= 50
+20261204.114426	25.6	Final Training  iter= 51
+20261204.114435	25.6	Final Training  iter= 52
+20261204.114444	25.6	Final Training  iter= 53
+20261204.114454	25.6	Final Training  iter= 54
+20261204.114503	25.6	Final Training  iter= 55
+20261204.114512	25.6	Final Training  iter= 56
+20261204.114522	25.6	Final Training  iter= 57
+20261204.114531	25.6	Final Training  iter= 58
+20261204.114540	25.6	Final Training  iter= 59
+20261204.114550	25.6	Final Training  iter= 60
+20261204.114559	25.6	Final Training  iter= 61
+20261204.114608	25.6	Final Training  iter= 62
+20261204.114618	25.6	Final Training  iter= 63
+20261204.114627	25.6	Final Training  iter= 64
+20261204.114633	25.5	Final Training END
+20261204.114634	25.5	Final Training Resultados Reportar
+20261204.114634	25.4	Final Training Resultados Cortes
+20261204.114636	25.5	Produccion START
+20261204.114707	35.8	Produccion semilla 1/10
+20261204.114718	35.8	Produccion semilla 2/10
+20261204.114729	35.8	Produccion semilla 3/10
+20261204.114739	35.8	Produccion semilla 4/10
+20261204.114750	35.8	Produccion semilla 5/10
+20261204.114800	35.9	Produccion semilla 6/10
+20261204.114811	35.8	Produccion semilla 7/10
+20261204.114821	35.8	Produccion semilla 8/10
+20261204.114832	35.8	Produccion semilla 9/10
+20261204.114843	35.8	Produccion semilla 10/10
+20261204.114844	35.8	Produccion END
+20261204.114844	35.8	Fin

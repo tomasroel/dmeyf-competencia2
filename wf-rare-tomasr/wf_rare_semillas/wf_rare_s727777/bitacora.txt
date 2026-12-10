@@ -1,0 +1,95 @@
+fecha	memLibre	mensaje
+20261203.185938	74.9	Dataset lectura
+20261203.185954	72.5	Data Quality
+20261203.185954	72.5	Feature Engineering Historico START
+20261203.190147	62	Feature Engineering Historico END
+20261203.190201	47.9	Training meses
+20261203.190201	47.9	Bayesian Optimization semillas
+20261203.190204	45.4	dtrain creado
+20261203.190205	51.8	validate_matrix creada
+20261203.190206	51.8	Bayesian Optimization configured
+20261203.190206	51.8	Bayesian Optimization START
+20261203.191136	9.4	Bayesian Optimization  iter= 1
+20261203.192000	40.7	Bayesian Optimization  iter= 2
+20261203.192302	38.9	Bayesian Optimization  iter= 3
+20261203.192540	41.3	Bayesian Optimization  iter= 4
+20261203.193357	40.1	Bayesian Optimization  iter= 5
+20261203.193640	38.8	Bayesian Optimization  iter= 6
+20261203.193919	36.9	Bayesian Optimization  iter= 7
+20261203.194805	31	Bayesian Optimization  iter= 8
+20261203.195627	30.7	Bayesian Optimization  iter= 9
+20261203.200442	30.6	Bayesian Optimization  iter= 10
+20261203.201320	30.4	Bayesian Optimization  iter= 11
+20261203.202148	29.3	Bayesian Optimization  iter= 12
+20261203.202149	29.3	Bayesian Optimization END
+20261203.202150	30.1	Final Training housekeeping
+20261203.202150	30.1	Final Training semillas
+20261203.202150	30.1	Final Training START
+20261203.202220	31.6	Final Training  iter= 1
+20261203.202228	31.6	Final Training  iter= 2
+20261203.202236	31.6	Final Training  iter= 3
+20261203.202244	31.6	Final Training  iter= 4
+20261203.202252	31.6	Final Training  iter= 5
+20261203.202259	31.6	Final Training  iter= 6
+20261203.202307	31.6	Final Training  iter= 7
+20261203.202315	31.6	Final Training  iter= 8
+20261203.202323	31.6	Final Training  iter= 9
+20261203.202330	31.6	Final Training  iter= 10
+20261203.202338	31.6	Final Training  iter= 11
+20261203.202346	31.6	Final Training  iter= 12
+20261203.202353	31.6	Final Training  iter= 13
+20261203.202401	31.6	Final Training  iter= 14
+20261203.202409	31.6	Final Training  iter= 15
+20261203.202416	31.6	Final Training  iter= 16
+20261203.202424	31.6	Final Training  iter= 17
+20261203.202432	31.6	Final Training  iter= 18
+20261203.202439	31.6	Final Training  iter= 19
+20261203.202447	31.6	Final Training  iter= 20
+20261203.202455	31.6	Final Training  iter= 21
+20261203.202502	31.6	Final Training  iter= 22
+20261203.202510	31.6	Final Training  iter= 23
+20261203.202517	31.6	Final Training  iter= 24
+20261203.202525	31.6	Final Training  iter= 25
+20261203.202533	31.6	Final Training  iter= 26
+20261203.202540	31.6	Final Training  iter= 27
+20261203.202548	31.6	Final Training  iter= 28
+20261203.202556	31.6	Final Training  iter= 29
+20261203.202603	31.6	Final Training  iter= 30
+20261203.202611	31.6	Final Training  iter= 31
+20261203.202619	31.6	Final Training  iter= 32
+20261203.202626	31.6	Final Training  iter= 33
+20261203.202634	31.6	Final Training  iter= 34
+20261203.202642	31.6	Final Training  iter= 35
+20261203.202649	31.6	Final Training  iter= 36
+20261203.202657	31.6	Final Training  iter= 37
+20261203.202705	31.6	Final Training  iter= 38
+20261203.202712	31.6	Final Training  iter= 39
+20261203.202720	31.6	Final Training  iter= 40
+20261203.202727	31.6	Final Training  iter= 41
+20261203.202735	31.6	Final Training  iter= 42
+20261203.202743	31.6	Final Training  iter= 43
+20261203.202750	31.6	Final Training  iter= 44
+20261203.202758	31.6	Final Training  iter= 45
+20261203.202806	31.6	Final Training  iter= 46
+20261203.202813	31.6	Final Training  iter= 47
+20261203.202821	31.6	Final Training  iter= 48
+20261203.202829	31.6	Final Training  iter= 49
+20261203.202836	31.6	Final Training  iter= 50
+20261203.202844	31.6	Final Training  iter= 51
+20261203.202852	31.6	Final Training  iter= 52
+20261203.202859	31.6	Final Training  iter= 53
+20261203.202907	31.6	Final Training  iter= 54
+20261203.202915	31.6	Final Training  iter= 55
+20261203.202923	31.6	Final Training  iter= 56
+20261203.202931	31.6	Final Training  iter= 57
+20261203.202939	31.6	Final Training  iter= 58
+20261203.202946	31.6	Final Training  iter= 59
+20261203.202954	31.6	Final Training  iter= 60
+20261203.203002	31.6	Final Training  iter= 61
+20261203.203011	31.6	Final Training  iter= 62
+20261203.203019	31.6	Final Training  iter= 63
+20261203.203028	31.6	Final Training  iter= 64
+20261203.203037	31.5	Final Training END
+20261203.203038	31.5	Final Training Resultados Reportar
+20261203.203038	31.5	Final Training Resultados Cortes
+20261203.203039	31.5	Fin

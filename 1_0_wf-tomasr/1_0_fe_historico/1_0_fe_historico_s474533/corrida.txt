@@ -1,0 +1,3 @@
+config: c1_fe_historico
+semilla_primigenia: 474533
+mejoras: fe_historico=TRUE fe_intrames=FALSE meses_rotos=FALSE pesos_meses=FALSE

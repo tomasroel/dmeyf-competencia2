@@ -1,0 +1,3 @@
+config: c2_fe_intrames
+semilla_primigenia: 727777
+mejoras: fe_historico=FALSE fe_intrames=TRUE meses_rotos=FALSE pesos_meses=FALSE

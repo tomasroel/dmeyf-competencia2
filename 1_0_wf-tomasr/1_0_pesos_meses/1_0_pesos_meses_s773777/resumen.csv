@@ -1,0 +1,2 @@
+columnas,auc_validacion_BO,auc_202106,num_iterations,num_leaves,min_sum_hessian_in_leaf,ganancia_maxima,envios_en_el_maximo,config,semilla_primigenia,mejoras
+762,528.578681318681,0.918406106004346,32,32,89.7117941407611,475774423.076923,10891,c4_pesos_meses,773777,pesos_meses

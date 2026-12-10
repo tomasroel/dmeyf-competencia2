@@ -1,0 +1,3 @@
+config: c4_pesos_meses
+semilla_primigenia: 787777
+mejoras: fe_historico=FALSE fe_intrames=FALSE meses_rotos=FALSE pesos_meses=TRUE

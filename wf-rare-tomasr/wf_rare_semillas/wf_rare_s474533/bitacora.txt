@@ -1,0 +1,95 @@
+fecha	memLibre	mensaje
+20261203.141456	69.6	Dataset lectura
+20261203.141509	67.2	Data Quality
+20261203.141510	67.2	Feature Engineering Historico START
+20261203.141632	56.4	Feature Engineering Historico END
+20261203.141644	42.3	Training meses
+20261203.141644	42.3	Bayesian Optimization semillas
+20261203.141647	39.9	dtrain creado
+20261203.141649	45.8	validate_matrix creada
+20261203.141649	45.8	Bayesian Optimization configured
+20261203.141649	45.8	Bayesian Optimization START
+20261203.142512	30.7	Bayesian Optimization  iter= 1
+20261203.143428	38.8	Bayesian Optimization  iter= 2
+20261203.144246	39.7	Bayesian Optimization  iter= 3
+20261203.145106	38.7	Bayesian Optimization  iter= 4
+20261203.145346	37	Bayesian Optimization  iter= 5
+20261203.145635	35.6	Bayesian Optimization  iter= 6
+20261203.145925	32.6	Bayesian Optimization  iter= 7
+20261203.150214	32.2	Bayesian Optimization  iter= 8
+20261203.151042	32.6	Bayesian Optimization  iter= 9
+20261203.151856	32.6	Bayesian Optimization  iter= 10
+20261203.152144	32.2	Bayesian Optimization  iter= 11
+20261203.152431	31.8	Bayesian Optimization  iter= 12
+20261203.152432	31.8	Bayesian Optimization END
+20261203.152433	35.8	Final Training housekeeping
+20261203.152433	35.8	Final Training semillas
+20261203.152433	35.8	Final Training START
+20261203.152455	37.3	Final Training  iter= 1
+20261203.152503	37.3	Final Training  iter= 2
+20261203.152511	37.3	Final Training  iter= 3
+20261203.152518	37.3	Final Training  iter= 4
+20261203.152526	37.3	Final Training  iter= 5
+20261203.152534	37.3	Final Training  iter= 6
+20261203.152541	37.3	Final Training  iter= 7
+20261203.152549	37.3	Final Training  iter= 8
+20261203.152556	37.3	Final Training  iter= 9
+20261203.152604	37.3	Final Training  iter= 10
+20261203.152611	37.3	Final Training  iter= 11
+20261203.152619	37.3	Final Training  iter= 12
+20261203.152627	37.3	Final Training  iter= 13
+20261203.152634	37.3	Final Training  iter= 14
+20261203.152642	37.3	Final Training  iter= 15
+20261203.152649	37.3	Final Training  iter= 16
+20261203.152657	37.3	Final Training  iter= 17
+20261203.152704	37.3	Final Training  iter= 18
+20261203.152712	37.3	Final Training  iter= 19
+20261203.152719	37.3	Final Training  iter= 20
+20261203.152727	37.3	Final Training  iter= 21
+20261203.152734	37.3	Final Training  iter= 22
+20261203.152742	37.3	Final Training  iter= 23
+20261203.152750	37.3	Final Training  iter= 24
+20261203.152757	37.3	Final Training  iter= 25
+20261203.152805	37.3	Final Training  iter= 26
+20261203.152812	37.3	Final Training  iter= 27
+20261203.152820	37.3	Final Training  iter= 28
+20261203.152827	37.3	Final Training  iter= 29
+20261203.152835	37.3	Final Training  iter= 30
+20261203.152842	37.3	Final Training  iter= 31
+20261203.152850	37.3	Final Training  iter= 32
+20261203.152857	37.3	Final Training  iter= 33
+20261203.152905	37.3	Final Training  iter= 34
+20261203.152912	37.3	Final Training  iter= 35
+20261203.152920	37.3	Final Training  iter= 36
+20261203.152928	37.3	Final Training  iter= 37
+20261203.152935	37.3	Final Training  iter= 38
+20261203.152943	37.3	Final Training  iter= 39
+20261203.152951	37.3	Final Training  iter= 40
+20261203.152958	37.3	Final Training  iter= 41
+20261203.153006	37.3	Final Training  iter= 42
+20261203.153014	37.3	Final Training  iter= 43
+20261203.153022	37.3	Final Training  iter= 44
+20261203.153029	37.3	Final Training  iter= 45
+20261203.153037	37.3	Final Training  iter= 46
+20261203.153044	37.3	Final Training  iter= 47
+20261203.153052	37.3	Final Training  iter= 48
+20261203.153100	37.3	Final Training  iter= 49
+20261203.153107	37.3	Final Training  iter= 50
+20261203.153115	37.3	Final Training  iter= 51
+20261203.153122	37.3	Final Training  iter= 52
+20261203.153130	37.3	Final Training  iter= 53
+20261203.153138	37.3	Final Training  iter= 54
+20261203.153145	37.3	Final Training  iter= 55
+20261203.153153	37.3	Final Training  iter= 56
+20261203.153200	37.3	Final Training  iter= 57
+20261203.153208	37.3	Final Training  iter= 58
+20261203.153216	37.3	Final Training  iter= 59
+20261203.153223	37.3	Final Training  iter= 60
+20261203.153230	37.3	Final Training  iter= 61
+20261203.153238	37.3	Final Training  iter= 62
+20261203.153245	37.3	Final Training  iter= 63
+20261203.153253	37.3	Final Training  iter= 64
+20261203.153302	37.1	Final Training END
+20261203.153303	37.1	Final Training Resultados Reportar
+20261203.153303	37.1	Final Training Resultados Cortes
+20261203.153304	37.1	Fin

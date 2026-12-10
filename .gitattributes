@@ -1,0 +1,2 @@
+# Se sube sin salidas (con los graficos plotly pesa unos 47 MB). Filtro definido en .git/config, ver README.
+analisis/analisis_corridas.ipynb filter=nbstrip

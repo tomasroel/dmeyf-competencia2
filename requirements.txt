@@ -5,6 +5,7 @@ pandas
 pyarrow
 matplotlib
 seaborn
+plotly          # renderiza en JupyterLab los gráficos plotly de analisis/analisis_corridas.ipynb (R)
 scipy
 ipykernel
 jupyterlab

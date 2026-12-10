@@ -1,0 +1,2 @@
+columnas,auc_validacion_BO,auc_202106,num_iterations,num_leaves,min_sum_hessian_in_leaf,ganancia_maxima,envios_en_el_maximo,config,semilla_primigenia,mejoras,learning_rate,auc_BO
+757,553.541318681319,0.929416269559427,32,32,22.0722207213883,500640000,12664,e0_epic,835927,epic,0.54620484621511,0.932996170919723

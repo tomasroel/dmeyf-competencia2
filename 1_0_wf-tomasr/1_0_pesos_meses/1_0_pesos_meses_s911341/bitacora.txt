@@ -1,0 +1,147 @@
+fecha	memLibre	mensaje
+20261206.233611	79.4	Dataset lectura
+20261206.233623	79	Data Quality
+20261206.233623	79	Feature Engineering Historico START
+20261206.233738	67.6	Feature Engineering Historico END
+20261206.233753	51.4	Training meses
+20261206.233753	51.4	Bayesian Optimization semillas
+20261206.233756	49.3	dtrain creado
+20261206.233757	55.2	validate_matrix creada
+20261206.233757	55.2	Bayesian Optimization configured
+20261206.233757	55.2	Bayesian Optimization START
+20261206.234553	51.2	Bayesian Optimization  iter= 1
+20261206.234831	50.5	Bayesian Optimization  iter= 2
+20261206.235112	51.9	Bayesian Optimization  iter= 3
+20261206.235351	52	Bayesian Optimization  iter= 4
+20261206.235628	51.9	Bayesian Optimization  iter= 5
+20261206.235903	50.5	Bayesian Optimization  iter= 6
+20261207.000141	48.1	Bayesian Optimization  iter= 7
+20261207.000422	45.9	Bayesian Optimization  iter= 8
+20261207.001216	40.7	Bayesian Optimization  iter= 9
+20261207.001504	39.5	Bayesian Optimization  iter= 10
+20261207.002302	42.3	Bayesian Optimization  iter= 11
+20261207.002537	42.3	Bayesian Optimization  iter= 12
+20261207.002537	42.3	Bayesian Optimization END
+20261207.002538	43	Final Training housekeeping
+20261207.002538	43	Final Training semillas
+20261207.002538	43	Final Training START
+20261207.002600	44.6	Final Training  iter= 1
+20261207.002607	44.6	Final Training  iter= 2
+20261207.002615	44.6	Final Training  iter= 3
+20261207.002622	44.5	Final Training  iter= 4
+20261207.002630	44.6	Final Training  iter= 5
+20261207.002637	44.6	Final Training  iter= 6
+20261207.002644	44.6	Final Training  iter= 7
+20261207.002652	44.6	Final Training  iter= 8
+20261207.002659	44.6	Final Training  iter= 9
+20261207.002707	44.6	Final Training  iter= 10
+20261207.002714	44.6	Final Training  iter= 11
+20261207.002721	44.6	Final Training  iter= 12
+20261207.002728	44.6	Final Training  iter= 13
+20261207.002736	44.6	Final Training  iter= 14
+20261207.002743	44.6	Final Training  iter= 15
+20261207.002751	44.6	Final Training  iter= 16
+20261207.002758	44.6	Final Training  iter= 17
+20261207.002805	44.6	Final Training  iter= 18
+20261207.002812	44.5	Final Training  iter= 19
+20261207.002820	44.6	Final Training  iter= 20
+20261207.002827	44.6	Final Training  iter= 21
+20261207.002834	44.6	Final Training  iter= 22
+20261207.002842	44.6	Final Training  iter= 23
+20261207.002849	44.6	Final Training  iter= 24
+20261207.002856	44.6	Final Training  iter= 25
+20261207.002904	44.6	Final Training  iter= 26
+20261207.002911	44.6	Final Training  iter= 27
+20261207.002918	44.5	Final Training  iter= 28
+20261207.002926	44.6	Final Training  iter= 29
+20261207.002933	44.6	Final Training  iter= 30
+20261207.002941	44.6	Final Training  iter= 31
+20261207.002948	44.6	Final Training  iter= 32
+20261207.002955	44.6	Final Training  iter= 33
+20261207.003003	44.6	Final Training  iter= 34
+20261207.003010	44.6	Final Training  iter= 35
+20261207.003017	44.5	Final Training  iter= 36
+20261207.003025	44.6	Final Training  iter= 37
+20261207.003032	44.6	Final Training  iter= 38
+20261207.003040	44.6	Final Training  iter= 39
+20261207.003047	44.6	Final Training  iter= 40
+20261207.003054	44.6	Final Training  iter= 41
+20261207.003101	44.6	Final Training  iter= 42
+20261207.003109	44.6	Final Training  iter= 43
+20261207.003116	44.6	Final Training  iter= 44
+20261207.003123	44.5	Final Training  iter= 45
+20261207.003131	44.5	Final Training  iter= 46
+20261207.003138	44.6	Final Training  iter= 47
+20261207.003145	44.6	Final Training  iter= 48
+20261207.003153	44.6	Final Training  iter= 49
+20261207.003200	44.6	Final Training  iter= 50
+20261207.003207	44.6	Final Training  iter= 51
+20261207.003215	44.6	Final Training  iter= 52
+20261207.003222	44.5	Final Training  iter= 53
+20261207.003229	44.5	Final Training  iter= 54
+20261207.003237	44.5	Final Training  iter= 55
+20261207.003244	44.5	Final Training  iter= 56
+20261207.003251	44.5	Final Training  iter= 57
+20261207.003258	44.5	Final Training  iter= 58
+20261207.003305	44.5	Final Training  iter= 59
+20261207.003312	44.5	Final Training  iter= 60
+20261207.003320	44.5	Final Training  iter= 61
+20261207.003327	44.5	Final Training  iter= 62
+20261207.003335	44.5	Final Training  iter= 63
+20261207.003342	44.5	Final Training  iter= 64
+20261207.003346	44.5	Final Training END
+20261207.003347	44.5	Final Training Resultados Reportar
+20261207.003348	44.4	Final Training Resultados Cortes
+20261207.003349	44.4	Produccion START
+20261207.003413	61.3	Produccion semilla 1/50
+20261207.003421	61.3	Produccion semilla 2/50
+20261207.003429	61.4	Produccion semilla 3/50
+20261207.003438	61.4	Produccion semilla 4/50
+20261207.003446	61.4	Produccion semilla 5/50
+20261207.003454	61.4	Produccion semilla 6/50
+20261207.003502	61.4	Produccion semilla 7/50
+20261207.003510	61.4	Produccion semilla 8/50
+20261207.003518	61.4	Produccion semilla 9/50
+20261207.003526	61.4	Produccion semilla 10/50
+20261207.003534	61.4	Produccion semilla 11/50
+20261207.003543	61.4	Produccion semilla 12/50
+20261207.003551	61.4	Produccion semilla 13/50
+20261207.003559	61.4	Produccion semilla 14/50
+20261207.003607	61.4	Produccion semilla 15/50
+20261207.003615	61.4	Produccion semilla 16/50
+20261207.003623	61.4	Produccion semilla 17/50
+20261207.003632	61.4	Produccion semilla 18/50
+20261207.003640	61.4	Produccion semilla 19/50
+20261207.003648	61.4	Produccion semilla 20/50
+20261207.003656	61.4	Produccion semilla 21/50
+20261207.003704	61.4	Produccion semilla 22/50
+20261207.003712	61.3	Produccion semilla 23/50
+20261207.003720	61.3	Produccion semilla 24/50
+20261207.003729	61.4	Produccion semilla 25/50
+20261207.003737	61.4	Produccion semilla 26/50
+20261207.003745	61.4	Produccion semilla 27/50
+20261207.003753	61.4	Produccion semilla 28/50
+20261207.003801	61.4	Produccion semilla 29/50
+20261207.003809	61.4	Produccion semilla 30/50
+20261207.003817	61.4	Produccion semilla 31/50
+20261207.003826	61.4	Produccion semilla 32/50
+20261207.003834	61.4	Produccion semilla 33/50
+20261207.003842	61.4	Produccion semilla 34/50
+20261207.003850	61.4	Produccion semilla 35/50
+20261207.003858	61.4	Produccion semilla 36/50
+20261207.003906	61.4	Produccion semilla 37/50
+20261207.003914	61.3	Produccion semilla 38/50
+20261207.003922	61.3	Produccion semilla 39/50
+20261207.003930	61.3	Produccion semilla 40/50
+20261207.003938	61.3	Produccion semilla 41/50
+20261207.003947	61.3	Produccion semilla 42/50
+20261207.003955	61.3	Produccion semilla 43/50
+20261207.004003	61.3	Produccion semilla 44/50
+20261207.004011	61.3	Produccion semilla 45/50
+20261207.004019	61.3	Produccion semilla 46/50
+20261207.004028	61.3	Produccion semilla 47/50
+20261207.004036	61.3	Produccion semilla 48/50
+20261207.004044	61.3	Produccion semilla 49/50
+20261207.004052	61.3	Produccion semilla 50/50
+20261207.004056	61.3	Produccion END
+20261207.004056	61.2	Fin

@@ -1,0 +1,5 @@
+config: e0_epic
+semilla_primigenia: 835927
+campos_eliminados: internet
+lags: 1 2
+fe_historico: FALSE

@@ -1,0 +1,101 @@
+# 2_0_wf-epic | e0_epic
+# Base de 2_0: wf-epic de Gustavo (config-epic.yaml) sin lags de orden 12 y sin la variable internet.
+# Igual a ../config-epic.yaml salvo: exp_name, directorios, notify, FEhistlags_ordenes, training.primigenias,
+# training.campos_eliminados, entrega y mejoras.
+# La primigenia la pone correr.sh (SEMILLA_PRIMIGENIA); semilla_primigenia es la que se usa si se corre sin el script.
+
+exp_name: "2_0_epic"
+
+directorios:
+  datasets: "~/buckets/b1/datasets"
+  exp: "~/buckets/b1/exp"   # la corrida queda en <exp>/<exp_name>/<exp_name>_s<primigenia>
+
+notify: "https://ntfy.sh/tomasr_dmeyf_bf_nuevo"
+
+etapa:
+  dataquality: TRUE
+  datadrifting: FALSE
+  FEintrames: FALSE
+  FEhistlags: TRUE
+  FEhistlags_ordenes: [1, 2]   # 2_0: wf-epic usa [1, 2, 12]; el lag 12 ya se probo y no funciona
+  FEhisttends: FALSE
+
+produccion:   # en wf-epic, "produccion" es el modelo final que se mide en 202106
+  train_final: [201901,201902,201903,201904,201905,201906,201907,201908,201909,201910,201911,201912,202001,202002,202003,202004,202005,202006,202007,202008,202009,202010,202011,202012,202101,202102,202103,202104]
+  future: [202106]
+  undersampling_final: 0.10
+  ranking_BO: [1]  # solo elijo el mejor de la Bayesian Optimization
+  hp_conversion: true
+  semillas_finales: 128
+  cortes: !expr seq(from = 8000, to= 15000, by = 500)
+
+entrega:      # 2_0: entrena hasta 202106 con los hiperparametros de la BO y predice 202108 (lo que se sube a Kaggle)
+  activo: true
+  train: [201901,201902,201903,201904,201905,201906,201907,201908,201909,201910,201911,201912,202001,202002,202003,202004,202005,202006,202007,202008,202009,202010,202011,202012,202101,202102,202103,202104,202105,202106]
+  future: [202108]
+  semillas: 128           # todo el semillerio final (6 primigenias x 128 = 768 predicciones)
+
+training:
+  primigenias: [911341, 474533, 835927, 140773, 554293, 727777]   # las corre correr.sh, en este orden
+  semilla_primigenia: [911341]
+  train: [201901,201902,201903,201904,201905,201906,201907,201908,201909,201910,201911,201912,202001,202002,202003,202004,202005,202006,202007,202008,202009,202010,202011,202012,202101,202102]
+  validate: [202104]
+  undersampling: 0.10
+  campos_excluidos: ["numero_de_cliente", "foto_mes", "clase_ternaria"]
+  campos_eliminados: ["internet"]   # 2_0: se borran al leer el dataset (sin data quality ni lags)
+
+bayesian:
+  kmaldicion: 3
+  ksemillerio: 32
+  repe: 1
+  iteraciones_inteligentes: 10
+  metrica: "gan"
+
+lgbm:
+  hs:
+    learning_rate: !expr paradox::p_dbl(lower = 0.1, upper = 1.5)
+    min_sum_hessian_in_leaf_log: !expr paradox::p_dbl(lower=  log2(1e-2), upper= log2(100) )
+  fijos:
+    boosting: "gbdt"
+    objective: "binary"
+    metric: "auc"
+    feature_pre_filter: FALSE
+    first_metric_only: FALSE
+    boost_from_average: TRUE
+    force_row_wise: TRUE
+    deterministic: TRUE
+    verbosity: -100
+    max_depth : -1
+    min_gain_to_split : 0
+    lambda_l1 : 0.0
+    lambda_l2 : 0.0
+    max_bin : 31
+    num_threads : 0
+
+    bagging_fraction : 1.0
+    pos_bagging_fraction : 1.0
+    neg_bagging_fraction : 1.0
+    is_unbalance : FALSE
+    scale_pos_weight : 1.0
+
+    drop_rate : 0.1
+    max_drop : 50
+    skip_drop : 0.5
+
+    extra_trees : FALSE
+
+    early_stopping : 0
+    min_data_in_leaf : 0
+    feature_fraction : 0.50
+    feature_fraction_bynode : 0.2
+
+    num_iterations : 32
+    num_leaves : 32
+    learning_rate : 0.02               # se modificara
+    min_sum_hessian_in_leaf : 1.0e-02  # se modificara
+
+mejoras:      # 2_0: apagadas = base
+  fe_intrames:            # las 78 FE de fe_seleccionadas_produccion.R (Grupo A), igual que 1_0, antes de los lags
+    activo: false
+  fe_historico:           # <variable>_histmean: promedio del cliente hasta el mes actual (sin NA), igual que 1_0
+    activo: false

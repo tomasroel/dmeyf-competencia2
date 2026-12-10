@@ -16,8 +16,16 @@ competencia_02*.csv
 modelito.txt
 curva_ganancia.csv
 prediccion_202106.csv
+prediccion_202108.csv
 
 # Secretos
 .env
 .Renviron
 kaggle.json
+
+# Cache del notebook de analisis (se regenera)
+analisis/cache/
+
+# Importancia por semilla: unos 2 MB por corrida (80 MB en total). Queda la promedio.
+# (las de baseline/ ya estaban en el repo antes de esta regla)
+feature_importance_por_semilla.csv

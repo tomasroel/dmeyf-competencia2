@@ -1,0 +1,294 @@
+fecha	memLibre	mensaje
+20261207.165323	76	Dataset lectura
+20261207.165334	75.8	Data Quality
+20261207.165336	75.7	Feature Engineering Historico lags START
+20261207.165448	64.2	Feature Engineering Historico lags END
+20261207.165502	65.8	Training meses
+20261207.165502	65.8	Bayesian Optimization semillas
+20261207.165504	65.8	dtrain creado
+20261207.165505	65.8	validate_matrix creada
+20261207.165505	65.9	Bayesian Optimization configured
+20261207.165505	65.9	Bayesian Optimization START
+20261207.181319	56.2	Bayesian Optimization  iter= 1
+20261207.184000	55.9	Bayesian Optimization  iter= 2
+20261207.190618	55.1	Bayesian Optimization  iter= 3
+20261207.193210	54.3	Bayesian Optimization  iter= 4
+20261207.195835	53	Bayesian Optimization  iter= 5
+20261207.202523	50.9	Bayesian Optimization  iter= 6
+20261207.205138	48.7	Bayesian Optimization  iter= 7
+20261207.205532	45.9	Bayesian Optimization  iter= 8
+20261207.210328	38.6	Bayesian Optimization  iter= 9
+20261207.211123	45.6	Bayesian Optimization  iter= 10
+20261207.211407	45.3	Bayesian Optimization  iter= 11
+20261207.211650	44.4	Bayesian Optimization  iter= 12
+20261207.212513	36.2	Bayesian Optimization  iter= 13
+20261207.212815	42	Bayesian Optimization  iter= 14
+20261207.213102	41.8	Bayesian Optimization  iter= 15
+20261207.213345	41.8	Bayesian Optimization  iter= 16
+20261207.213638	41.7	Bayesian Optimization  iter= 17
+20261207.214431	38.6	Bayesian Optimization  iter= 18
+20261207.214431	38.6	Bayesian Optimization END
+20261207.214436	43.9	Final Training START
+20261207.214437	43.9	Final Training semillas
+20261207.214450	46.2	Final Training  iter= 1  ,BO_rank=1
+20261207.214456	46.2	Final Training  iter= 2  ,BO_rank=1
+20261207.214501	46.2	Final Training  iter= 3  ,BO_rank=1
+20261207.214507	46.2	Final Training  iter= 4  ,BO_rank=1
+20261207.214514	46.2	Final Training  iter= 5  ,BO_rank=1
+20261207.214520	46.2	Final Training  iter= 6  ,BO_rank=1
+20261207.214525	46.2	Final Training  iter= 7  ,BO_rank=1
+20261207.214531	46.2	Final Training  iter= 8  ,BO_rank=1
+20261207.214537	46.2	Final Training  iter= 9  ,BO_rank=1
+20261207.214543	46.2	Final Training  iter= 10  ,BO_rank=1
+20261207.214548	46.2	Final Training  iter= 11  ,BO_rank=1
+20261207.214554	46.2	Final Training  iter= 12  ,BO_rank=1
+20261207.214600	46.2	Final Training  iter= 13  ,BO_rank=1
+20261207.214606	46.2	Final Training  iter= 14  ,BO_rank=1
+20261207.214612	46.2	Final Training  iter= 15  ,BO_rank=1
+20261207.214617	46.2	Final Training  iter= 16  ,BO_rank=1
+20261207.214624	46.2	Final Training  iter= 17  ,BO_rank=1
+20261207.214630	46.2	Final Training  iter= 18  ,BO_rank=1
+20261207.214636	46.2	Final Training  iter= 19  ,BO_rank=1
+20261207.214642	46.2	Final Training  iter= 20  ,BO_rank=1
+20261207.214647	46.2	Final Training  iter= 21  ,BO_rank=1
+20261207.214653	46.2	Final Training  iter= 22  ,BO_rank=1
+20261207.214659	46.2	Final Training  iter= 23  ,BO_rank=1
+20261207.214705	46.2	Final Training  iter= 24  ,BO_rank=1
+20261207.214711	46.2	Final Training  iter= 25  ,BO_rank=1
+20261207.214717	46.2	Final Training  iter= 26  ,BO_rank=1
+20261207.214722	46.2	Final Training  iter= 27  ,BO_rank=1
+20261207.214728	46.2	Final Training  iter= 28  ,BO_rank=1
+20261207.214734	46.2	Final Training  iter= 29  ,BO_rank=1
+20261207.214740	46.2	Final Training  iter= 30  ,BO_rank=1
+20261207.214746	46.2	Final Training  iter= 31  ,BO_rank=1
+20261207.214752	46.2	Final Training  iter= 32  ,BO_rank=1
+20261207.214757	46.2	Final Training  iter= 33  ,BO_rank=1
+20261207.214803	46.2	Final Training  iter= 34  ,BO_rank=1
+20261207.214809	46.2	Final Training  iter= 35  ,BO_rank=1
+20261207.214816	46.2	Final Training  iter= 36  ,BO_rank=1
+20261207.214821	46.2	Final Training  iter= 37  ,BO_rank=1
+20261207.214827	46.2	Final Training  iter= 38  ,BO_rank=1
+20261207.214833	46.2	Final Training  iter= 39  ,BO_rank=1
+20261207.214839	46.2	Final Training  iter= 40  ,BO_rank=1
+20261207.214845	46.2	Final Training  iter= 41  ,BO_rank=1
+20261207.214850	46.2	Final Training  iter= 42  ,BO_rank=1
+20261207.214856	46.2	Final Training  iter= 43  ,BO_rank=1
+20261207.214902	46.2	Final Training  iter= 44  ,BO_rank=1
+20261207.214908	46.2	Final Training  iter= 45  ,BO_rank=1
+20261207.214913	46.2	Final Training  iter= 46  ,BO_rank=1
+20261207.214919	46.2	Final Training  iter= 47  ,BO_rank=1
+20261207.214925	46.2	Final Training  iter= 48  ,BO_rank=1
+20261207.214931	46.2	Final Training  iter= 49  ,BO_rank=1
+20261207.214937	46.2	Final Training  iter= 50  ,BO_rank=1
+20261207.214943	46.2	Final Training  iter= 51  ,BO_rank=1
+20261207.214949	46.2	Final Training  iter= 52  ,BO_rank=1
+20261207.214954	46.2	Final Training  iter= 53  ,BO_rank=1
+20261207.215000	46.2	Final Training  iter= 54  ,BO_rank=1
+20261207.215006	46.2	Final Training  iter= 55  ,BO_rank=1
+20261207.215012	46.2	Final Training  iter= 56  ,BO_rank=1
+20261207.215017	46.2	Final Training  iter= 57  ,BO_rank=1
+20261207.215023	46.2	Final Training  iter= 58  ,BO_rank=1
+20261207.215029	46.2	Final Training  iter= 59  ,BO_rank=1
+20261207.215035	46.2	Final Training  iter= 60  ,BO_rank=1
+20261207.215041	46.2	Final Training  iter= 61  ,BO_rank=1
+20261207.215046	46.2	Final Training  iter= 62  ,BO_rank=1
+20261207.215052	46.2	Final Training  iter= 63  ,BO_rank=1
+20261207.215058	46.2	Final Training  iter= 64  ,BO_rank=1
+20261207.215104	46.2	Final Training  iter= 65  ,BO_rank=1
+20261207.215109	46.2	Final Training  iter= 66  ,BO_rank=1
+20261207.215115	46.2	Final Training  iter= 67  ,BO_rank=1
+20261207.215121	46.2	Final Training  iter= 68  ,BO_rank=1
+20261207.215126	46.2	Final Training  iter= 69  ,BO_rank=1
+20261207.215132	46.2	Final Training  iter= 70  ,BO_rank=1
+20261207.215138	46.2	Final Training  iter= 71  ,BO_rank=1
+20261207.215143	46.2	Final Training  iter= 72  ,BO_rank=1
+20261207.215149	46.2	Final Training  iter= 73  ,BO_rank=1
+20261207.215155	46.2	Final Training  iter= 74  ,BO_rank=1
+20261207.215201	46.2	Final Training  iter= 75  ,BO_rank=1
+20261207.215206	46.2	Final Training  iter= 76  ,BO_rank=1
+20261207.215213	46.2	Final Training  iter= 77  ,BO_rank=1
+20261207.215219	46.2	Final Training  iter= 78  ,BO_rank=1
+20261207.215224	46.2	Final Training  iter= 79  ,BO_rank=1
+20261207.215230	46.2	Final Training  iter= 80  ,BO_rank=1
+20261207.215236	46.2	Final Training  iter= 81  ,BO_rank=1
+20261207.215241	46.2	Final Training  iter= 82  ,BO_rank=1
+20261207.215247	46.2	Final Training  iter= 83  ,BO_rank=1
+20261207.215253	46.2	Final Training  iter= 84  ,BO_rank=1
+20261207.215259	46.2	Final Training  iter= 85  ,BO_rank=1
+20261207.215304	46.2	Final Training  iter= 86  ,BO_rank=1
+20261207.215310	46.2	Final Training  iter= 87  ,BO_rank=1
+20261207.215316	46.2	Final Training  iter= 88  ,BO_rank=1
+20261207.215322	46.2	Final Training  iter= 89  ,BO_rank=1
+20261207.215327	46.2	Final Training  iter= 90  ,BO_rank=1
+20261207.215333	46.2	Final Training  iter= 91  ,BO_rank=1
+20261207.215339	46.2	Final Training  iter= 92  ,BO_rank=1
+20261207.215345	46.2	Final Training  iter= 93  ,BO_rank=1
+20261207.215350	46.2	Final Training  iter= 94  ,BO_rank=1
+20261207.215357	46.2	Final Training  iter= 95  ,BO_rank=1
+20261207.215403	46.2	Final Training  iter= 96  ,BO_rank=1
+20261207.215408	46.2	Final Training  iter= 97  ,BO_rank=1
+20261207.215414	46.2	Final Training  iter= 98  ,BO_rank=1
+20261207.215420	46.2	Final Training  iter= 99  ,BO_rank=1
+20261207.215425	46.2	Final Training  iter= 100  ,BO_rank=1
+20261207.215431	46.2	Final Training  iter= 101  ,BO_rank=1
+20261207.215437	46.2	Final Training  iter= 102  ,BO_rank=1
+20261207.215443	46.2	Final Training  iter= 103  ,BO_rank=1
+20261207.215448	46.2	Final Training  iter= 104  ,BO_rank=1
+20261207.215454	46.2	Final Training  iter= 105  ,BO_rank=1
+20261207.215500	46.2	Final Training  iter= 106  ,BO_rank=1
+20261207.215506	46.2	Final Training  iter= 107  ,BO_rank=1
+20261207.215511	46.2	Final Training  iter= 108  ,BO_rank=1
+20261207.215517	46.2	Final Training  iter= 109  ,BO_rank=1
+20261207.215523	46.2	Final Training  iter= 110  ,BO_rank=1
+20261207.215529	46.2	Final Training  iter= 111  ,BO_rank=1
+20261207.215534	46.2	Final Training  iter= 112  ,BO_rank=1
+20261207.215540	46.2	Final Training  iter= 113  ,BO_rank=1
+20261207.215546	46.2	Final Training  iter= 114  ,BO_rank=1
+20261207.215552	46.2	Final Training  iter= 115  ,BO_rank=1
+20261207.215558	46.2	Final Training  iter= 116  ,BO_rank=1
+20261207.215603	46.2	Final Training  iter= 117  ,BO_rank=1
+20261207.215609	46.2	Final Training  iter= 118  ,BO_rank=1
+20261207.215615	46.2	Final Training  iter= 119  ,BO_rank=1
+20261207.215621	46.2	Final Training  iter= 120  ,BO_rank=1
+20261207.215627	46.2	Final Training  iter= 121  ,BO_rank=1
+20261207.215633	46.2	Final Training  iter= 122  ,BO_rank=1
+20261207.215638	46.2	Final Training  iter= 123  ,BO_rank=1
+20261207.215644	46.2	Final Training  iter= 124  ,BO_rank=1
+20261207.215650	46.2	Final Training  iter= 125  ,BO_rank=1
+20261207.215656	46.2	Final Training  iter= 126  ,BO_rank=1
+20261207.215701	46.2	Final Training  iter= 127  ,BO_rank=1
+20261207.215707	46.2	Final Training  iter= 128  ,BO_rank=1
+20261207.215708	46.2	Final Training END
+20261207.215709	46.2	Final Prediction Resultados
+20261207.215711	46.2	Final Prediction END
+20261207.215711	46.2	Entrega START
+20261207.215729	46.3	Entrega semilla 1/128
+20261207.215735	46.3	Entrega semilla 2/128
+20261207.215741	46.3	Entrega semilla 3/128
+20261207.215747	46.3	Entrega semilla 4/128
+20261207.215753	46.3	Entrega semilla 5/128
+20261207.215759	46.3	Entrega semilla 6/128
+20261207.215805	46.3	Entrega semilla 7/128
+20261207.215811	46.3	Entrega semilla 8/128
+20261207.215817	46.3	Entrega semilla 9/128
+20261207.215823	46.3	Entrega semilla 10/128
+20261207.215829	46.3	Entrega semilla 11/128
+20261207.215835	46.3	Entrega semilla 12/128
+20261207.215841	46.3	Entrega semilla 13/128
+20261207.215847	46.3	Entrega semilla 14/128
+20261207.215853	46.3	Entrega semilla 15/128
+20261207.215859	46.3	Entrega semilla 16/128
+20261207.215905	46.3	Entrega semilla 17/128
+20261207.215911	46.3	Entrega semilla 18/128
+20261207.215917	46.3	Entrega semilla 19/128
+20261207.215923	46.3	Entrega semilla 20/128
+20261207.215929	46.3	Entrega semilla 21/128
+20261207.215935	46.3	Entrega semilla 22/128
+20261207.215941	46.3	Entrega semilla 23/128
+20261207.215947	46.3	Entrega semilla 24/128
+20261207.215953	46.3	Entrega semilla 25/128
+20261207.215959	46.3	Entrega semilla 26/128
+20261207.220005	46.3	Entrega semilla 27/128
+20261207.220011	46.3	Entrega semilla 28/128
+20261207.220017	46.3	Entrega semilla 29/128
+20261207.220023	46.3	Entrega semilla 30/128
+20261207.220029	46.3	Entrega semilla 31/128
+20261207.220035	46.3	Entrega semilla 32/128
+20261207.220041	46.3	Entrega semilla 33/128
+20261207.220047	46.3	Entrega semilla 34/128
+20261207.220053	46.3	Entrega semilla 35/128
+20261207.220059	46.3	Entrega semilla 36/128
+20261207.220105	46.3	Entrega semilla 37/128
+20261207.220111	46.3	Entrega semilla 38/128
+20261207.220117	46.3	Entrega semilla 39/128
+20261207.220123	46.3	Entrega semilla 40/128
+20261207.220129	46.3	Entrega semilla 41/128
+20261207.220135	46.3	Entrega semilla 42/128
+20261207.220141	46.3	Entrega semilla 43/128
+20261207.220147	46.3	Entrega semilla 44/128
+20261207.220153	46.3	Entrega semilla 45/128
+20261207.220159	46.3	Entrega semilla 46/128
+20261207.220205	46.3	Entrega semilla 47/128
+20261207.220211	46.3	Entrega semilla 48/128
+20261207.220217	46.3	Entrega semilla 49/128
+20261207.220223	46.3	Entrega semilla 50/128
+20261207.220229	46.3	Entrega semilla 51/128
+20261207.220235	46.3	Entrega semilla 52/128
+20261207.220241	46.3	Entrega semilla 53/128
+20261207.220247	46.3	Entrega semilla 54/128
+20261207.220253	46.3	Entrega semilla 55/128
+20261207.220259	46.3	Entrega semilla 56/128
+20261207.220305	46.3	Entrega semilla 57/128
+20261207.220311	46.3	Entrega semilla 58/128
+20261207.220317	46.3	Entrega semilla 59/128
+20261207.220323	46.3	Entrega semilla 60/128
+20261207.220329	46.3	Entrega semilla 61/128
+20261207.220335	46.3	Entrega semilla 62/128
+20261207.220341	46.3	Entrega semilla 63/128
+20261207.220347	46.3	Entrega semilla 64/128
+20261207.220353	46.3	Entrega semilla 65/128
+20261207.220359	46.3	Entrega semilla 66/128
+20261207.220405	46.3	Entrega semilla 67/128
+20261207.220411	46.3	Entrega semilla 68/128
+20261207.220417	46.3	Entrega semilla 69/128
+20261207.220423	46.3	Entrega semilla 70/128
+20261207.220429	46.3	Entrega semilla 71/128
+20261207.220435	46.3	Entrega semilla 72/128
+20261207.220441	46.3	Entrega semilla 73/128
+20261207.220447	46.3	Entrega semilla 74/128
+20261207.220453	46.3	Entrega semilla 75/128
+20261207.220459	46.3	Entrega semilla 76/128
+20261207.220505	46.3	Entrega semilla 77/128
+20261207.220511	46.3	Entrega semilla 78/128
+20261207.220517	46.3	Entrega semilla 79/128
+20261207.220523	46.3	Entrega semilla 80/128
+20261207.220529	46.3	Entrega semilla 81/128
+20261207.220535	46.3	Entrega semilla 82/128
+20261207.220541	46.3	Entrega semilla 83/128
+20261207.220547	46.3	Entrega semilla 84/128
+20261207.220553	46.3	Entrega semilla 85/128
+20261207.220559	46.3	Entrega semilla 86/128
+20261207.220605	46.3	Entrega semilla 87/128
+20261207.220611	46.3	Entrega semilla 88/128
+20261207.220617	46.3	Entrega semilla 89/128
+20261207.220624	46.3	Entrega semilla 90/128
+20261207.220630	46.3	Entrega semilla 91/128
+20261207.220636	46.3	Entrega semilla 92/128
+20261207.220642	46.3	Entrega semilla 93/128
+20261207.220648	46.3	Entrega semilla 94/128
+20261207.220654	46.3	Entrega semilla 95/128
+20261207.220700	46.3	Entrega semilla 96/128
+20261207.220706	46.3	Entrega semilla 97/128
+20261207.220712	46.3	Entrega semilla 98/128
+20261207.220718	46.3	Entrega semilla 99/128
+20261207.220724	46.3	Entrega semilla 100/128
+20261207.220730	46.3	Entrega semilla 101/128
+20261207.220736	46.3	Entrega semilla 102/128
+20261207.220742	46.3	Entrega semilla 103/128
+20261207.220748	46.3	Entrega semilla 104/128
+20261207.220754	46.3	Entrega semilla 105/128
+20261207.220800	46.3	Entrega semilla 106/128
+20261207.220806	46.3	Entrega semilla 107/128
+20261207.220813	46.3	Entrega semilla 108/128
+20261207.220819	46.3	Entrega semilla 109/128
+20261207.220825	46.3	Entrega semilla 110/128
+20261207.220831	46.3	Entrega semilla 111/128
+20261207.220837	46.3	Entrega semilla 112/128
+20261207.220843	46.3	Entrega semilla 113/128
+20261207.220849	46.3	Entrega semilla 114/128
+20261207.220855	46.3	Entrega semilla 115/128
+20261207.220901	46.3	Entrega semilla 116/128
+20261207.220907	46.3	Entrega semilla 117/128
+20261207.220913	46.3	Entrega semilla 118/128
+20261207.220919	46.3	Entrega semilla 119/128
+20261207.220925	46.3	Entrega semilla 120/128
+20261207.220931	46.3	Entrega semilla 121/128
+20261207.220937	46.3	Entrega semilla 122/128
+20261207.220943	46.3	Entrega semilla 123/128
+20261207.220949	46.3	Entrega semilla 124/128
+20261207.220955	46.3	Entrega semilla 125/128
+20261207.221001	46.3	Entrega semilla 126/128
+20261207.221007	46.3	Entrega semilla 127/128
+20261207.221014	46.3	Entrega semilla 128/128
+20261207.221014	46.3	Entrega END
+20261207.221015	46.3	Fin

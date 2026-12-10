@@ -1,0 +1,5 @@
+config: e1_fe_historico
+semilla_primigenia: 140773
+campos_eliminados: internet
+lags: 1 2
+fe_historico: TRUE
